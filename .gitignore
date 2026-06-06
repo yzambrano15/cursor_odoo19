@@ -1,0 +1,25 @@
+# Odoo Core repository (cloned for IDE lookup)
+/odoo/
+
+# Local Python virtual environment
+/venv/
+/.venv/
+
+# Python caching and compiled bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Docker state and volumes
+.docker-data/
+docker-compose.override.yml
+
+# System and logs
+*.log
+.DS_Store
+Thumbs.db
