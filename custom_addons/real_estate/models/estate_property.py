@@ -41,3 +41,12 @@ class EstateProperty(models.Model):
     )
     
     property_type_id = fields.Many2one('estate.property.type', string='Tipo de Propiedad')  
+
+    _expected_price_positive = models.Constraint(
+        "CHECK(expected_price > 0)",
+        "The expected price must be positive.",
+    )
+    _selling_price_positive = models.Constraint(
+        "CHECK(selling_price >= 0)",
+        "The selling price must be non-negative.",
+    )
